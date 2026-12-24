@@ -1,0 +1,355 @@
+{
+  "title": "THANKSGIVING JEOPARDY!",
+  "teams": [
+    {
+      "name": "Team Chai",
+      "color": "#e53935"
+    },
+    {
+      "name": "Team Coffee",
+      "color": "#43a047"
+    },
+    {
+      "name": "Team Samosa",
+      "color": "#fb8c00"
+    },
+    {
+      "name": "Team Burger",
+      "color": "#8e24aa"
+    }
+  ],
+  "rounds": [
+    {
+      "name": "Jeopardy!",
+      "categories": [
+        {
+          "name": "Name That Place",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Name this landmark",
+              "answer": "The Eiffel Tower (France)",
+              "hint": "iron tower in paris"
+            },
+            {
+              "value": 400,
+              "clue": "Name this landmark",
+              "answer": "Stonehenge (UK)",
+              "hint": "ring of standing stones in england"
+            },
+            {
+              "value": 600,
+              "clue": "Name this landmark",
+              "answer": "The Leaning Tower of Pisa (Italy)",
+              "hint": "the tilt is the clue"
+            },
+            {
+              "value": 800,
+              "clue": "Name this landmark",
+              "answer": "The Taj Mahal (India)",
+              "hint": "white marble tomb in agra"
+            },
+            {
+              "value": 1000,
+              "clue": "Name this landmark",
+              "answer": "The Golden Temple, Amritsar (India)",
+              "hint": "gold-covered temple in the middle of a sacred pool"
+            }
+          ]
+        },
+        {
+          "name": "Where in the World?",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Name this landmark",
+              "answer": "The Pyramids of Giza (Egypt)",
+              "hint": "only ancient wonder still standing"
+            },
+            {
+              "value": 400,
+              "clue": "Name this landmark",
+              "answer": "Mount Rushmore (USA)",
+              "hint": "four presidents carved in granite"
+            },
+            {
+              "value": 600,
+              "clue": "Name this landmark",
+              "answer": "Buckingham Palace (UK)",
+              "hint": "london home of the royal family"
+            },
+            {
+              "value": 800,
+              "clue": "Name this landmark",
+              "answer": "India Gate, Delhi (India)",
+              "hint": "war memorial arch in the capital"
+            },
+            {
+              "value": 1000,
+              "clue": "Name this landmark",
+              "answer": "The Gateway of India, Mumbai (India)",
+              "hint": "stone arch on the waterfront facing the sea"
+            }
+          ]
+        },
+        {
+          "name": "Science & Space",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "In 2014, India's Mangalyaan became its first mission to orbit this planet",
+              "answer": "What is Mars?"
+            },
+            {
+              "value": 400,
+              "clue": "The famous Koh-i-Noor is a huge one of these, the hardest natural substance",
+              "answer": "What is a diamond?"
+            },
+            {
+              "value": 600,
+              "clue": "The chemical symbol for tin",
+              "answer": "What is Sn?",
+              "hint": "from the latin \"stannum\""
+            },
+            {
+              "value": 800,
+              "clue": "In 2023, India's Chandrayaan-3 landed near the south pole of this world",
+              "answer": "What is the Moon?"
+            },
+            {
+              "value": 1000,
+              "clue": "India's first satellite, launched in 1975, was named after this ancient astronomer",
+              "answer": "Who is Aryabhata?"
+            }
+          ]
+        },
+        {
+          "name": "Around the World",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "The largest ocean on Earth",
+              "answer": "What is the Pacific?"
+            },
+            {
+              "value": 400,
+              "clue": "This south indian city is called the \"Silicon Valley of India\"",
+              "answer": "What is Bengaluru?"
+            },
+            {
+              "value": 600,
+              "clue": "Mount Everest sits on the border of Nepal and this country",
+              "answer": "What is China?"
+            },
+            {
+              "value": 800,
+              "clue": "This is India's largest state by area, home to Jaipur and the Thar desert",
+              "answer": "What is Rajasthan?"
+            },
+            {
+              "value": 1000,
+              "clue": "Name all the countries of the Indian subcontinent (7)",
+              "answer": "India, Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, Maldives",
+              "hint": "30 seconds, one speaker. Afghanistan is an optional bonus.",
+              "dailyDouble": true
+            }
+          ]
+        },
+        {
+          "name": "Hard Riddles",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "What is so fragile that saying its name breaks it?",
+              "answer": "Silence"
+            },
+            {
+              "value": 400,
+              "clue": "I speak without a mouth and hear without ears. I have no body, but I come alive with wind.",
+              "answer": "An echo"
+            },
+            {
+              "value": 600,
+              "clue": "The person who makes it sells it. The person who buys it never uses it. The person who uses it never knows.",
+              "answer": "A coffin"
+            },
+            {
+              "value": 800,
+              "clue": "What 8-letter word has just one letter in it?",
+              "answer": "Envelope"
+            },
+            {
+              "value": 1000,
+              "clue": "I'm not alive, but I grow. I have no lungs, but I need air. Water kills me.",
+              "answer": "Fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Double Jeopardy!",
+      "categories": [
+        {
+          "name": "Thanksgiving",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "The day after Thanksgiving, famous for huge sales, is called this",
+              "answer": "What is Black Friday?"
+            },
+            {
+              "value": 800,
+              "clue": "In 1863 this president proclaimed a national day of Thanksgiving",
+              "answer": "Who is Abraham Lincoln?"
+            },
+            {
+              "value": 1200,
+              "clue": "The Pilgrims shared the 1621 harvest feast with this Native American people",
+              "answer": "Who are the Wampanoag?"
+            },
+            {
+              "value": 1600,
+              "clue": "This New York department store has held a famous Thanksgiving Day Parade since 1924",
+              "answer": "What is Macy's?"
+            },
+            {
+              "value": 2000,
+              "clue": "In 1941 Congress set Thanksgiving as this Thursday of November",
+              "answer": "What is the fourth Thursday?",
+              "hint": "not the last one",
+              "dailyDouble": true
+            }
+          ]
+        },
+        {
+          "name": "Chai Hard",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "This triangular fried pastry stuffed with spiced potato and peas is the ultimate chai-time snack",
+              "answer": "What is a samosa?"
+            },
+            {
+              "value": 800,
+              "clue": "This fresh Indian cheese, made by curdling milk, is the star of palak ___",
+              "answer": "What is paneer?"
+            },
+            {
+              "value": 1200,
+              "clue": "Teens love this fast-casual chain where you build a burrito bowl",
+              "answer": "What is Chipotle?"
+            },
+            {
+              "value": 1600,
+              "clue": "These deep-fried milk balls soaked in rose-cardamom syrup are a mithai favorite",
+              "answer": "What is gulab jamun?"
+            },
+            {
+              "value": 2000,
+              "clue": "The most expensive spice by weight, it turns biryani golden",
+              "answer": "What is saffron?"
+            }
+          ]
+        },
+        {
+          "name": "Hum Aapke Hain Quiz",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "This 1995 SRK and Kajol romance played in a Mumbai theater for over 25 years",
+              "answer": "What is Dilwale Dulhania Le Jayenge (DDLJ)?"
+            },
+            {
+              "value": 800,
+              "clue": "In this 2009 Aamir Khan film, \"all is well\" became a catchphrase",
+              "answer": "What is 3 Idiots?"
+            },
+            {
+              "value": 1200,
+              "clue": "A.R. Rahman won two Oscars for the music of this 2008 film set in Mumbai",
+              "answer": "What is Slumdog Millionaire?"
+            },
+            {
+              "value": 1600,
+              "clue": "\"Naatu Naatu\" from this 2022 S.S. Rajamouli epic won an Oscar",
+              "answer": "What is RRR?",
+              "dailyDouble": true
+            },
+            {
+              "value": 2000,
+              "clue": "This 2001 Aamir Khan film about a village cricket match against British officers earned an Oscar nomination",
+              "answer": "What is Lagaan?"
+            }
+          ]
+        },
+        {
+          "name": "Desi Trivia",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "India's national animal",
+              "answer": "What is the Bengal tiger?"
+            },
+            {
+              "value": 800,
+              "clue": "This five-day festival of lights celebrates Lord Rama's return to Ayodhya",
+              "answer": "What is Diwali?"
+            },
+            {
+              "value": 1200,
+              "clue": "This river, holiest in Hinduism, flows through Varanasi",
+              "answer": "What is the Ganga (Ganges)?"
+            },
+            {
+              "value": 1600,
+              "clue": "Designed by Le Corbusier, this city is the capital of both Punjab and Haryana",
+              "answer": "What is Chandigarh?"
+            },
+            {
+              "value": 2000,
+              "clue": "This self-taught Indian mathematician is the subject of \"The Man Who Knew Infinity\"",
+              "answer": "Who is Srinivasa Ramanujan?"
+            }
+          ]
+        },
+        {
+          "name": "Riddle Me This, Beta",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "What has hands but cannot clap?",
+              "answer": "A clock"
+            },
+            {
+              "value": 800,
+              "clue": "What gets wetter the more it dries?",
+              "answer": "A towel"
+            },
+            {
+              "value": 1200,
+              "clue": "I have cities but no houses, mountains but no trees, water but no fish.",
+              "answer": "A map"
+            },
+            {
+              "value": 1600,
+              "clue": "What can run but never walks, has a mouth but never talks, has a head but never weeps, and a bed but never sleeps?",
+              "answer": "A river"
+            },
+            {
+              "value": 2000,
+              "clue": "Ek thaal moti se bhara, sabke sir par ulta dhara. Chaaron taraf woh thaal phirey, moti usse na ek girey.",
+              "answer": "Aasman (the sky)",
+              "hint": "a thaal full of pearls turned upside down over everyone"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "Made in India",
+    "clue": "This strategy game began in India around the 6th century as chaturanga, and is now played on 64 squares worldwide.",
+    "answer": "What is chess?"
+  }
+}
